@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+.env
+
+# Streamlit
+.streamlit/
+
+# Logs
+*.log
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Zip Files
+*.zip
+
+# Trained Models
+ml/trained_model/
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+
+# Generated Reports
+reports/
+data/reports/
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
